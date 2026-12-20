@@ -1,0 +1,31 @@
+{
+  "nombre": "Keily Midence",
+  "handle": "@keilylatinaceo",
+  "idioma": "es",
+  "cta": "",
+  "nombres": [
+    "Keily Midence",
+    "KeilyLatinaCEO",
+    "Tus números en una hoja",
+    "Freeway Insurance",
+    "Innovative Co.",
+    "Porter",
+    "Texas"
+  ],
+  "cambia": {
+    "kelly": "Keily",
+    "kaylee": "Keily",
+    "keyli": "Keily",
+    "friway": "Freeway",
+    "free way": "Freeway"
+  },
+  "musica": "",
+  "duracion_max": 60,
+  "piel": {
+    "fuerza": 0.45,
+    "suave": 0.8,
+    "color": 0,
+    "ojeras": 0.4
+  },
+  "estilo": "editorial"
+}

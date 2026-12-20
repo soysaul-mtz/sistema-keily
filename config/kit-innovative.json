@@ -1,0 +1,29 @@
+{
+  "nombre": "Innovative Co.",
+  "handle": "@innovativeco.tx",
+  "idioma": "es",
+  "cta": "",
+  "nombres": [
+    "Innovative Co.",
+    "Luxury, Anywhere.",
+    "innovativeco.store",
+    "eau de parfum",
+    "eau de toilette",
+    "Keily Midence"
+  ],
+  "cambia": {
+    "kelly": "Keily",
+    "kaylee": "Keily",
+    "keyli": "Keily",
+    "friway": "Freeway",
+    "free way": "Freeway"
+  },
+  "musica": "",
+  "duracion_max": 60,
+  "piel": {
+    "fuerza": 0.45,
+    "suave": 0.8,
+    "color": 0,
+    "ojeras": 0.4
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "nombre": "Freeway Insurance - Porter, Texas",
+  "handle": "@midenceenterprises",
+  "idioma": "es",
+  "cta": "",
+  "nombres": [
+    "Freeway Insurance",
+    "Midence Enterprises",
+    "Porter",
+    "Texas",
+    "Texas Motors Title Services",
+    "SR-22",
+    "non-owner",
+    "bonded title",
+    "Keily Midence"
+  ],
+  "cambia": {
+    "kelly": "Keily",
+    "kaylee": "Keily",
+    "keyli": "Keily",
+    "friway": "Freeway",
+    "free way": "Freeway"
+  },
+  "musica": "",
+  "duracion_max": 60,
+  "piel": {
+    "fuerza": 0.45,
+    "suave": 0.8,
+    "color": 0,
+    "ojeras": 0.4
+  }
+}

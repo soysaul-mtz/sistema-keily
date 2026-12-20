@@ -1,0 +1,4 @@
+# lo privado de Keily: nunca se sube
+privado/*
+!privado/LEEME.md
+.DS_Store
