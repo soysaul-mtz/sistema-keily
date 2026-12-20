@@ -39,7 +39,7 @@ Antes de contratar cualquiera: dile para qué es, qué plan le alcanza, el preci
 
 ## Lo que NO necesita
 
-- **Grok:** no por ahora. En su caso Claude hace todo el trabajo directo.
+- **Grok:** no hace falta para empezar. Hoy Claude hace todo el trabajo directo. Es opcional y es para después: cuando ya publique con ritmo y quiera pedir todo desde un solo chat, con un equipo de agentes que debate los guiones antes de enseñárselos. El instalador ya está listo en `grok/INSTALAR.md`. Antes de pagarlo, que Saúl le confirme el plan y el precio del día.
 - **Higgsfield o generadores de imagen:** no para empezar. El contenido de Innovative usa fotos reales del producto y el de su marca personal, sus fotos reales.
 - **Otra computadora:** no es obligatorio. La suya alcanza para Cinematic Cut y los carruseles. Los editores con animaciones van a ir lentos; si con el uso resulta que la detienen, se le dice con los tiempos medidos para que decida. No se le promete que todo va a ir rápido.
 

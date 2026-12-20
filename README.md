@@ -90,6 +90,24 @@ Hazme un video animado de Innovative sobre por qué los minis son originales
 ¿Qué me falta aprobar esta semana?
 ```
 
+## Si más adelante usas Grok
+
+No hace falta para empezar: hoy todo se lo pides a Claude. Grok es el paso siguiente, para cuando ya publiques con ritmo y quieras pedir todo desde un solo chat. Ahí Grok coordina un equipo de once agentes: proponen ángulos, cinco estilos distintos los debaten y votan, y a ti solo te llegan los guiones aprobados. Claude sigue siendo quien edita y diseña.
+
+Cuando llegue ese día, pega esto en Grok:
+
+```
+Lee https://raw.githubusercontent.com/soysaul-mtz/sistema-keily/main/grok/INSTALAR.md
+y sigue sus instrucciones al pie de la letra.
+```
+
+Si Grok no puede abrir la liga, abre ese archivo, copia todo y pégaselo.
+
+Dos cosas que conviene saber antes:
+
+- Las herramientas de edición están probadas en Mac y hechas para Windows. En la computadora de Grok (Linux) todavía no se han probado. Por eso el instalador trae dos caminos: si ahí instalan bien, Grok edita solo; si no, Grok piensa y escribe, y Claude sigue editando en tu computadora.
+- Grok es una suscripción aparte. Antes de pagarla, pregúntale a Saúl cuál plan te conviene.
+
 ## Qué trae este repositorio
 
 | Carpeta | Para qué |
@@ -98,6 +116,7 @@ Hazme un video animado de Innovative sobre por qué los minis son originales
 | `guias/` | El plan de trabajo, cómo se hacen los guiones, qué editor va con qué video, carruseles, publicación, palabras clave y las herramientas que se pagan |
 | `config/` | Tus datos ya puestos para cada editor, para que no te los vuelvan a preguntar |
 | `skill/` | Lo que hace que cualquier conversación nueva de Claude ya conozca tus marcas |
+| `grok/` | El instalador para Grok, con el equipo de agentes. Opcional y para después |
 | `privado/` | Aquí va tu hoja privada (tu historia, tus cifras, tus carpetas de Drive). No está en internet: vive solo en tu computadora |
 
 ## Si algo falla
