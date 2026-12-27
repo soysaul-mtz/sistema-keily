@@ -91,6 +91,12 @@ Todos mis editores y los carruseles vienen en **un solo repositorio**, con una s
 https://raw.githubusercontent.com/soysaul-mtz/editores-ia/main/INSTALAR-LINUX.md
 ```
 
+Si no puedes abrir esa liga, bájala y léela desde el archivo (o usa el archivo «Editores y carruseles en Linux» si te lo pasé junto con este):
+
+```
+curl -fsSL https://raw.githubusercontent.com/soysaul-mtz/editores-ia/main/INSTALAR-LINUX.md -o ~/INSTALAR-LINUX.md
+```
+
 Quedan en `~/editores-ia`. Todo se instala dentro de esa carpeta: no se instala nada en el sistema ni hace falta contraseña de administrador.
 
 | Motor | Para qué lo uso |
