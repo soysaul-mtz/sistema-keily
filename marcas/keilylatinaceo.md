@@ -81,7 +81,7 @@ Minimalista, elegante, femenina y profesional. Sus logos, colores y letras ofici
 ## Edición
 
 - **Del diario:** Cinematic Cut. Corte limpio, subtítulos legibles con la palabra importante resaltada, filtro de cara muy suave.
-- **Videos importantes** (su historia, lanzamientos): Editor Sinergéticos, aspecto **Editorial** o **Cálido**.
+- **Videos importantes** (su historia, lanzamientos): Cinematic 3D, aspecto **Editorial** o **Cálido**.
 - Retoque natural. Nada que le cambie las facciones.
 - Duración: de 30 a 60 segundos.
 - Cómo graba: con iPhone, con retomas y plática entre tomas, a veces en varios clips.

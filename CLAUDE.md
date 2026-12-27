@@ -20,7 +20,7 @@ Cada marca tiene su voz, sus colores y sus reglas. **Nunca mezcles el tono, los 
 |---|---|
 | Ideas, guiones, «¿qué grabo?» | `guias/2-GUIONES.md` |
 | Editar un video | `guias/3-EDICION.md` y luego la guía del editor que toque |
-| Un carrusel | `guias/4-CARRUSELES.md` y luego la guía de carruseles-ia |
+| Un carrusel | `guias/4-CARRUSELES.md` y luego la guía del motor de carruseles (`C:\editores-ia\carruseles`) |
 | Programar o publicar | `guias/5-PUBLICACION.md` |
 | «Comenta la palabra…» | `guias/6-PALABRAS-CLAVE.md` |
 | Qué herramientas pagar | `guias/7-HERRAMIENTAS.md` |

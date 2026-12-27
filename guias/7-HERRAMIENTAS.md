@@ -14,7 +14,7 @@ Para Claude: Keily pidió gastar lo menos posible, aprovechar lo que ya paga y s
 
 ## Lo que se instala gratis
 
-Los cinco repositorios de herramientas (Cinematic Cut, Editor Sinergéticos, editor de testimoniales, motor de videos animados y carruseles). No tienen costo ni mensualidad. Todo corre en su computadora.
+Los editores: un solo repositorio con cinco motores (Cinematic Cut, Cinematic 3D, testimoniales, videos animados y carruseles). No tienen costo ni mensualidad. Todo corre en su computadora.
 
 ## Lo que sí habría que pagar, y cuándo
 

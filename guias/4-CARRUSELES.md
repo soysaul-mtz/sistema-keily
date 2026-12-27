@@ -1,20 +1,18 @@
 # 4 · Carruseles de las tres marcas
 
-Para Claude: los carruseles se arman con la herramienta **carruseles-ia** (`C:\Keily\herramientas\carruseles-ia`). Su guía de diseño (`guia/DISENO-CARRUSELES.md`) tiene las reglas de tamaño, letra y revisión: léela completa. Esta guía pone **lo de Keily**: las tres marcas, de dónde salen los temas y qué aprueba.
+Para Claude: los carruseles se arman con el motor de carruseles de los editores (`C:\editores-ia\carruseles`). Su guía de diseño (`guia/DISENO-CARRUSELES.md`) tiene las reglas de tamaño, letra y revisión: léela completa. Esta guía pone **lo de Keily**: las tres marcas, de dónde salen los temas y qué aprueba ella.
 
-## Al instalar: crea las tres marcas
+## Cómo se aprueba el estilo de cada marca
 
-La herramienta maneja una carpeta por marca. Después de instalarla, crea las tres con su propio comando (`PY` es el Python de la herramienta; su guía dice dónde está):
+Cada marca tiene su ficha en `C:\editores-ia\carruseles\marcas\<marca>\ficha.md` (`keilylatinaceo`, `freeway-insurance`, `innovative-co`). Empieza en «SIN LLENAR» y se aprueba **una sola vez**, con una muestra de 3 imágenes, siguiendo el archivo de esa marca:
 
-```
-PY nuevo.py marca keilylatinaceo
-PY nuevo.py marca freeway-insurance
-PY nuevo.py marca innovative-co
-```
+| Marca | Archivo en `C:\Keily\sistema\editores\` |
+|---|---|
+| KeilyLatinaCEO | `CARRUSELES-KEILYLATINACEO.md` |
+| Freeway Insurance | `CARRUSELES-FREEWAY-INSURANCE.md` |
+| Innovative Co. | `CARRUSELES-INNOVATIVE-CO.md` |
 
-Cada una queda en `carruseles-ia\marcas\<marca>\` con su `ficha.md` en «SIN LLENAR». Llena cada ficha con la tabla de abajo.
-
-Los logos, colores y letras oficiales están en su carpeta de Drive de cada marca (las ligas están en `privado\ficha-privada.md`). Pídele que descargue el logo en PNG y su foto de perfil de cada marca y los deje en la carpeta que le digas. **Los colores y las letras salen de esos archivos, no se inventan.**
+Los logos, colores y letras oficiales están en su carpeta de Drive de cada marca (las ligas están en `privado\ficha-privada.md`). Pídele que descargue el logo en PNG y su foto de perfil de cada marca y los deje en la carpeta que le digas. **Los colores y las letras se toman de ahí, no se inventan.**
 
 ## Ficha de estilo de cada marca
 
@@ -53,7 +51,7 @@ Tres cosas, por separado y en este orden:
 2. **La vista previa** del diseño.
 3. **El texto de la publicación.**
 
-Las imágenes finales se crean solo después del «aprobado» de la vista previa. La herramienta deja las imágenes en su carpeta `carruseles\<marca>\AAAA-MM-DD-palabra\`. Copia las finales a `C:\Keily\<marca>\3 Carruseles\AAAA-MM-DD tema\`, que es donde ella las busca.
+Las imágenes finales se crean solo después del «aprobado» de la vista previa. El motor deja las imágenes en `C:\editores-ia\carruseles\carruseles\<marca>\AAAA-MM-DD-palabra\`. Copia las finales a `C:\Keily\<marca>\3 Carruseles\AAAA-MM-DD tema\`, que es donde ella las busca.
 
 ## Reglas propias de Keily
 

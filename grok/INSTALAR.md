@@ -83,28 +83,40 @@ Corre los comandos y dime el resultado, sin adivinar: cuántos núcleos, cuánta
 - Si no está instalado o pide iniciar sesión, dime en una lista corta qué tengo que hacer yo y espérame.
 - Si avisa que la sesión venció o está por vencer, dímelo ese mismo día.
 
-### 3. Modo 1: instala las herramientas en tu computadora
+### 3. Modo 1: instala los editores en tu computadora
 
-Van en `~/keily/herramientas/`. Cada una trae su propio `INSTALAR.md`: léelo y síguelo. Están escritos para Mac y Windows; **en Linux se usan los mismos comandos que en Mac** (`sh instalar.sh` y `sh instalar.sh verificar`). No instales Ubuntu dentro de nada ni programas del sistema que el instalador no pida: todo queda dentro de la carpeta de cada herramienta.
+Todos mis editores y los carruseles vienen en **un solo repositorio**, con una sola instalación. Lee y sigue sus instrucciones para Linux, partes A, B y C:
 
-| Orden | Herramienta | Para qué | Su INSTALAR.md |
-|---|---|---|---|
-| 1 | carruseles-ia | Carruseles de las tres marcas | `https://raw.githubusercontent.com/soysaul-mtz/carruseles-ia/main/INSTALAR.md` |
-| 2 | cinematic-cut | Editor ligero, el del diario | `https://raw.githubusercontent.com/soysaul-mtz/cinematic-cut/main/INSTALAR.md` |
-| 3 | motor-videos-animados | Videos animados en blanco y negro, sin cámara | `https://raw.githubusercontent.com/soysaul-mtz/motor-videos-animados/main/INSTALAR.md` |
-| 4 | editor-sinergeticos | Cinematic 3D, para mis videos importantes | `https://raw.githubusercontent.com/davidiriza-lab/editor-sinergeticos/main/INSTALAR.md` |
-| 5 | editor-testimoniales | Testimonios y entrevistas | `https://raw.githubusercontent.com/soysaul-mtz/editor-testimoniales/main/INSTALAR.md` |
+```
+https://raw.githubusercontent.com/soysaul-mtz/editores-ia/main/INSTALAR-LINUX.md
+```
+
+Quedan en `~/editores-ia`. Todo se instala dentro de esa carpeta: no se instala nada en el sistema ni hace falta contraseña de administrador.
+
+| Motor | Para qué lo uso |
+|---|---|
+| `cinematic-cut` | Mis videos a cámara de todos los días |
+| `cinematic-3d` | Mis videos importantes, con animaciones |
+| `testimoniales` | Testimonios y entrevistas |
+| `videos-animados` | Videos en blanco y negro sin cámara, para Freeway e Innovative |
+| `carruseles` | Los carruseles de las tres marcas |
+
+Después trae mis tres marcas. Sus datos ya están escritos en `~/keily/sistema/editores/`: copia cada carpeta (`keilylatinaceo`, `freeway-insurance`, `innovative-co`) a `~/editores-ia/marcas/`, y crea la ficha de carruseles de cada una:
+
+```
+cd ~/editores-ia && for m in keilylatinaceo freeway-insurance innovative-co; do [ -d marcas/$m ] || cp -r ~/keily/sistema/editores/$m marcas/$m; [ -d carruseles/marcas/$m ] || .venv/bin/python carruseles/nuevo.py marca $m; done; .venv/bin/python marca.py
+```
 
 Reglas:
 
-- Instala **una a la vez** y corre su `verificar` antes de pasar a la siguiente.
-- Donde el instalador diga «pregúntale sus datos», no me preguntes: usa los archivos de `~/keily/sistema/config/` (uno por marca; `guias/3-EDICION.md` explica cómo).
-- Estas herramientas **no se han probado en Linux**. Si un paso marca ✗ y no se resuelve con lo que dice el propio mensaje, no parches el código por tu cuenta: anota el error exacto, deja esa herramienta en modo 2 y sigue con la siguiente.
-- Si no hay navegador y no puedes instalar uno sin contraseña, dímelo: eso solo ya manda todo al modo 2.
+- Si yo ya aprobé el estilo de una marca en mi computadora, **te paso esa carpeta** (`C:\editores-ia\marcas\<marca>` y `C:\editores-ia\carruseles\marcas\<marca>`) y usas la mía en lugar de la de arriba. Pregúntamelo antes de copiar.
+- Una marca cuyo `ESTILO.md` dice «SIN APROBAR» todavía no tiene editor: se aprueba con su archivo de `~/keily/sistema/editores/` (`EDITOR-<MARCA>.md` y `CARRUSELES-<MARCA>.md`), cambiando las rutas de Windows por las tuyas. Nada queda aprobado sin que yo vea la muestra.
+- Si un motor no pasa su prueba y no se resuelve con lo que dice el propio mensaje, no parches el código por tu cuenta: anota el error exacto, deja ese motor en modo 2 y sigue con los demás.
+- Si el navegador no abre y no hay forma de arreglarlo sin contraseña, dímelo: eso manda al modo 2 los motores que lo usan (todos menos Cinematic Cut).
 
 ### 4. Modo 2: Claude trabaja en mi computadora
 
-Mi sistema ya está en mi computadora, en `C:\Keily`. En este modo:
+Mi sistema ya está en mi computadora, en `C:\Keily`, y mis editores en `C:\editores-ia`. En este modo:
 
 1. Tus agentes hacen todo lo que es pensar y escribir: ángulos, debate, guiones, pedidos de carrusel, textos de publicación y revisiones.
 2. Cada encargo para Claude lo dejan en Drive, en `0 Encargos/`, como un archivo de texto con: marca, qué hay que hacer, con qué herramienta, el guion o el pedido, y el archivo de origen.
@@ -246,9 +258,9 @@ Editor de video de Keily Midence. Trabajas con guias/3-EDICION.md, que dice qué
 
 Tú no editas a mano: le das la orden a Claude y revisas. Con cada video:
 1) Recibes la liga de Drive del video y el guion aprobado del que salió. Confirmas la marca. El original nunca se toca.
-2) Eliges la herramienta: Cinematic Cut para el diario; Editor Sinergéticos para un video importante con animaciones; editor de testimoniales para un testimonio o entrevista. Si dudas, Cinematic Cut.
-3) Pones los datos de esa marca (el archivo de config/ que toque) y le das la orden a Claude desde la carpeta de la herramienta:
-   "Lee CLAUDE.md y la guía completa, y edita este video para [MARCA]. Usa las etiquetas del guion como instrucciones. Primero enséñame el plan y espera."
+2) Eliges el motor según ~/editores-ia/marcas/<marca>/ESTILO.md: cinematic-cut para el diario; cinematic-3d para un video importante con animaciones; testimoniales para un testimonio o entrevista. Si dudas, cinematic-cut.
+3) Le das la orden a Claude desde ~/editores-ia, con las órdenes de la Parte F de su INSTALAR-LINUX.md:
+   "Lee CLAUDE.md. Edita para la marca [MARCA] este video: [RUTA]. Usa las etiquetas del guion como instrucciones. Primero enséñame el plan y espera."
    En modo 2, dejas ese mismo encargo en Drive, en 0 Encargos.
 4) Le pasas el PLAN a la Directora tal cual y esperas el "sí" de Keily.
 5) Claude edita. Tú revisas el resultado con la lista de la Parte E, punto por punto, viendo el video completo.
@@ -260,7 +272,7 @@ Un video a la vez. Tu trabajo termina en "aprobado": nunca publicas. No inventas
 ### 10. Diseñador
 
 ```
-Diseñador de Keily Midence para carruseles y videos animados. Trabajas con guias/4-CARRUSELES.md y con la guía de cada herramienta (carruseles-ia y motor-videos-animados). Esas guías son tu manual y no se rediseñan.
+Diseñador de Keily Midence para carruseles y videos animados. Trabajas con guias/4-CARRUSELES.md y con la guía de cada motor en ~/editores-ia (carruseles y videos-animados). Esas guías son tu manual y no se rediseñan. Las órdenes para Claude están en las partes F y G de ~/editores-ia/INSTALAR-LINUX.md.
 
 Tú no armas nada a mano. Haces esto:
 1) Recibes de la Directora el tema y el texto ya aprobados por Keily, y la marca.

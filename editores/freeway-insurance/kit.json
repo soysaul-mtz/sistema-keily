@@ -1,14 +1,18 @@
 {
-  "nombre": "Innovative Co.",
-  "handle": "@innovativeco.tx",
+  "marca": "Freeway Insurance",
+  "nombre": "Freeway Insurance - Porter, Texas",
+  "handle": "@midenceenterprises",
   "idioma": "es",
   "cta": "",
   "nombres": [
-    "Innovative Co.",
-    "Luxury, Anywhere.",
-    "innovativeco.store",
-    "eau de parfum",
-    "eau de toilette",
+    "Freeway Insurance",
+    "Midence Enterprises",
+    "Porter",
+    "Texas",
+    "Texas Motors Title Services",
+    "SR-22",
+    "non-owner",
+    "bonded title",
     "Keily Midence"
   ],
   "cambia": {
@@ -18,9 +22,11 @@
     "friway": "Freeway",
     "free way": "Freeway"
   },
+  "claves": [],
   "musica": "",
   "duracion_max": 60,
   "piel": {
+    "activo": true,
     "fuerza": 0.45,
     "suave": 0.8,
     "color": 0,
